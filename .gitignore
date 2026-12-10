@@ -1,0 +1,15 @@
+# Log di esecuzione temporanei (non da commitare)
+_build_run*.log
+_build_run*.txt
+
+# Script di sonda/debug temporanei
+_probe*.py
+_postcheck.py
+_download_missing.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Log della build (opzionale: tenuto nel mirror ma non tracciato separatamente)
+afenergia-site-mirror/_build.log
